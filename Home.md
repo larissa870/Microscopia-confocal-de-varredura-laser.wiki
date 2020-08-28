@@ -1,0 +1,5 @@
+ A idéia básica que levaria ao desenvolvimento do microscópio confocal teve origem nas observações de Marvin Minsky que na década de 1950 tentava estudar as conexões entre as células do sistema nervoso central e percebeu que a iluminação de um volume relativamente grande de material era o que levava ao aumento do espalhamento da luz utilizada. Alem disso a observação de materiais com maiores volumes acabava incluindo na imagem formada fótons advindos de outros planos da amostra que não eram o plano de foco da objetiva naquele momento. Esta contaminação de fótons vindos de outros planos focais limitava em muito a qualidade da imagem, comprometendo a informação obtida pela visualização dos materiais analisados. Microscopia confocal é uma técnica utilizada para aumentar o contraste da imagem microscópica e construir imagens tridimensionais através da utilização de um orifício de abertura, pinhole, que permite uma grande definição de imagem em amostras mais espessas que o plano focal. 
+
+![](https://img.medicalexpo.com/pt/images_me/photo-g/84543-10396164.jpg)
+
+
